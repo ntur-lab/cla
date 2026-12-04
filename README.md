@@ -20,15 +20,15 @@ Building a truly sovereign and resilient data stack isn’t a solo journey—it�
 - Test & Feedback: Join our early partner network to evaluate real-world use cases, stress-test streaming pipelines, and shape our technical roadmap.
 - Connect with the Team: Reach out to discuss technical integrations, compliance requirements, or custom architectural fits for your enterprise.
 
-## Contribution License Agreement
+## Contribution License Agreement (version 1.1)
 
-In this repository we're hosting our [Contribution License Agreement (CLA)](CONTRIBUTION-LICENSE-AGREEMENT.pdf); a version in Markdown format is available [here](CONTRIBUTION-LICENSE-AGREEMENT.md).
+In this repository we're hosting our [Contribution License Agreement 1.1 (CLA)](CONTRIBUTION-LICENSE-AGREEMENT-1.1.pdf); a version in Markdown format is available [here](CONTRIBUTION-LICENSE-AGREEMENT-1.1).
 
 This contributor agreement documents the rights granted by contributors to Us and because we want to protect Your right, we decided to adopt the [Harmony Contributor Agreement](https://www.harmonyagreements.org/).
 Our CLA is indeed copy-pasted from it.
 
 In order to accept you contribution, you'll have confirm it via our automated CLA pull request verification.  
-Alternatively you can [download](CONTRIBUTION-LICENSE-AGREEMENT.pdf), sign and send it to [cla@ntur-lab.com](mailto:cla@ntur-lab.com).
+Alternatively you can [download](CONTRIBUTION-LICENSE-AGREEMENT-1.1.pdf), sign and send it to [cla@ntur-lab.com](mailto:cla@ntur-lab.com).
 
 > This is a legally binding document, so *please read it carefully before agreeing to it*.
 
