@@ -22,7 +22,7 @@ Building a truly sovereign and resilient data stack isn’t a solo journey—it�
 
 ## Contribution License Agreement (version 1.1)
 
-In this repository we're hosting our [Contribution License Agreement 1.1 (CLA)](CONTRIBUTION-LICENSE-AGREEMENT-1.1.pdf); a version in Markdown format is available [here](CONTRIBUTION-LICENSE-AGREEMENT-1.1).
+In this repository we're hosting our [Contribution License Agreement 1.1 (CLA)](CONTRIBUTION-LICENSE-AGREEMENT-1.1.pdf); a version in Markdown format is available [here](CONTRIBUTION-LICENSE-AGREEMENT-1.1.md).
 
 This contributor agreement documents the rights granted by contributors to Us and because we want to protect Your right, we decided to adopt the [Harmony Contributor Agreement](https://www.harmonyagreements.org/).
 Our CLA is indeed copy-pasted from it.
