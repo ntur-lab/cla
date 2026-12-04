@@ -3,7 +3,7 @@
 Thank you for your interest in contributing to [Ntur Lab](https://ntur-lab.com) ("We" or "Us") projects.
 
 This contributor agreement ("Agreement") documents the rights granted by contributors to Us. To make this document effective, please confirm it via our automated CLA pull request verification.  
-Alternatively you can [download](CONTRIBUTION-LICENSE-AGREEMENT-1.0.pdf), sign and send it to [cla@ntur-lab.com](mailto:cla@ntur-lab.com).
+Alternatively you can [download](previous-versions/CONTRIBUTION-LICENSE-AGREEMENT-1.0.pdf), sign and send it to [cla@ntur-lab.com](mailto:cla@ntur-lab.com).
 
 This is a legally binding document, so please read it carefully before agreeing to it. The Agreement may cover one or more software projects managed by Us.
 
