@@ -7,9 +7,14 @@ and the project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.
 
 ## [1.1] - 2026-12-04
 
+### Added
+- Specific provenance rules, copyright ownership, and third-party dependency guidelines for dual-licensing in `CONTRIBUTING.md`
+
 ### Changed
-- Introduce CLA v1.1 (.md and .pdf) with updated governing law and repository-specific outbound licensing terms
-- Update README references to link to CLA v1.1
+- Introduce CLA v1.1 (.md and .pdf) with updated governing law, company legal entity name, structured offline execution tables, and repository-specific outbound licensing terms
+- Clarify contributor guidelines, code review expectations, and documentation comment style in `CONTRIBUTING.md`
+- Configure official reporting email and clean up template instructions in `CODE-OF-CONDUCT.md`
+- Update `README.md` references, links, copy, and license attributions
 - Archive original agreement as v1.0 (.md and .pdf)
 
 ## [1.0] - 2026-11-06

@@ -1,9 +1,9 @@
 # NTUR LAB Contributor License Agreement (CLA)
 
-Thank you for your interest in contributing to [Ntur Lab](https://ntur-lab.com) ("We" or "Us") projects.
+Thank you for your interest in contributing to [Ntur Lab Srl](https://ntur-lab.com) ("Ntur Lab", "We" or "Us") projects.
 
 This contributor agreement ("Agreement") documents the rights granted by contributors to Us. To make this document effective, please confirm it via our automated CLA pull request verification.  
-Alternatively you can [download](previous-versions/CONTRIBUTION-LICENSE-AGREEMENT-1.0.pdf), sign and send it to [cla@ntur-lab.com](mailto:cla@ntur-lab.com).
+Alternatively you can [download](CONTRIBUTION-LICENSE-AGREEMENT-1.1.pdf), sign and send it to [cla@ntur-lab.com](mailto:cla@ntur-lab.com).
 
 This is a legally binding document, so please read it carefully before agreeing to it. The Agreement may cover one or more software projects managed by Us.
 
@@ -85,20 +85,27 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL EITHER PART
 
 ### Execution Details (For Manual / Offline Submission)
 
-**Contributor (Individual):**
-* Full Legal Name: __________________________________
-* GitHub / GitLab Handle: ____________________________
-* Email: ____________________________________________
-* Date: _____________________________________________
+| **Contributor (Individual)** |                                                   |
+|:----|:---|
+| Full Legal Name:             | `_______________________________________________` |
+| GitHub / GitLab Handle:      | `_______________________________________________` |
+| Email:                       | `_______________________________________________` |
+| Signature:                   | `_______________________________________________` |
+| Date:                        | `_______________________________________________` |
 
-**Contributor (Legal Entity / Corporate):**
-* Legal Entity Name: _________________________________
-* Authorized Representative Name & Title: ______________
-* Email: ____________________________________________
-* Authorized Contributors (Usernames / Email domain): __
-* Date: _____________________________________________
+| **Contributor (Legal Entity / Corporate)** |                                                                                                                                                                                                                                                                       |
+|:---|:---|
+| Legal Entity Name:                                  | `_______________________________________________`                                                                                                                                                                                                                     |
+| Authorized Representative Name & Title:             | `_______________________________________________`                                                                                                                                                                                                                     |
+| Email:                                              | `_______________________________________________`                                                                                                                                                                                                                     |
+| Authorized Contributors (Usernames / Email domain): | `_______________________________________________`<br>`_______________________________________________`<br>`_______________________________________________`<br>`_______________________________________________`<br>`_______________________________________________` |
+| Signature:                                          | `_______________________________________________`                                                                                                                                                                                                                     |
+| Date:                                               | `_______________________________________________`                                                                                                                                                                                                                     |
 
-**Project Maintainer (Us):**
-* Entity Name: NTUR LAB SRL
-* Authorized Signature: ______________________________
-* Date: _____________________________________________
+| **Project Maintainer (Us)** |                                                   |
+|:---|:---|
+| Legal Entity Name:                      | NTUR LAB SRL                                      |
+| Authorized Representative Name & Title: | Lorenzo Speranzoni (CEO)                          |
+| Email:                                  | cla@ntur-lab.com                                  |
+| Signature:                              | `_______________________________________________` |
+| Date:                                   | `_______________________________________________` |

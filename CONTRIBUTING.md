@@ -7,7 +7,7 @@ First off, thank you for the time you'll eventually take to contribute! 🧡
 
 This project adheres to the Contributor Covenant [code of conduct](CODE-OF-CONDUCT.md).
 By participating, you are expected to uphold this code.
-Please report unacceptable behavior to [code-of-conduct@ntur-lab.com](mailto:code-of-conduct@ntur-lab.com])
+Please report unacceptable behavior to [code-of-conduct@ntur-lab.com](mailto:code-of-conduct@ntur-lab.com)
 
 Our community is based on mutual respect and consideration. We are using English as the common language for communication.
 If English is not your native language, don't be afraid to ask for help in case you have difficulties expressing yourself.
@@ -25,7 +25,7 @@ We use GitHub issues to track bugs and enhancements.
 If you have a general usage question, please ask on project specific [GitHub Discussions](https://docs.github.com/en/discussions/quickstart).
 
 If you are reporting a bug, please help to speed up problem diagnosis by providing as much information as possible.
-For non-trivial bugs provide a [Minimal Reproducable Example](https://stackoverflow.com/help/minimal-reproducible-example), preferably as a GitHub repository. Make sure to include the database, either as an in memory database or if that is not possible using https://www.testcontainers.org/[Testcontainers].
+For non-trivial bugs provide a [Minimal Reproducable Example](https://stackoverflow.com/help/minimal-reproducible-example), preferably as a GitHub repository. Make sure to include the database, either as an in memory database or if that is not possible using [Testcontainers](https://www.testcontainers.org/).
 The preferred build tool is Cargo and our preferred language for bug reports is Rust (but of course it depends on the project).
 
 <a id="security-vulnerabilities"></a>
@@ -61,27 +61,38 @@ For the impatient, if you want to submit a quick pull request (polishing, trivia
 5. Try to reuse existing test sample code (domain classes).
    Try not to amend existing test cases but create new ones dedicated to the changes you're making to the codebase.
    Try to test as locally as possible but potentially also add integration tests.
-6. In the Javadoc for the newly added test cases refer to the issue the changes apply to like this
+6. In the doc comments for the newly added test cases refer to the issue the changes apply to like this
 
     ```rust
     #[test]
     fn your_test_method() { ... }
     ```
 
-7. Make sure you added yourself as author in the headers of the classes you touched.
-   Amend the date range in the Apache License header if needed.
-   For new types, add the license header (copy from another file and set the current year only).
-8. Make sure you follow the <<commit-messages>> guidelines.
+7. Make sure you added yourself as author in the headers of the files you touched, and update the copyright year if needed.   
+   For new files, copy the repository's standard license header from an existing file and set the current year only.
+8. Make sure you follow the [Commit messages](#commit-messages) guidelines.
 9. Make sure you provide your full name and an email address registered with your GitHub account.
 10. You may sign your commits with a GPG key.
    As we generally cherry-pick commits for merging, it can happen that your signature is replaced by a signature from a maintainer that pushes your changes to the target branches.
+
+<a id="cla-and-licensing"></a>
+### Contributor License Agreement (CLA) & Third-Party Code
+
+Before we can merge any pull request, you must sign our [Contributor License Agreement 1.1 (CLA)](CONTRIBUTION-LICENSE-AGREEMENT-1.1.md) (either via our automated PR check or by sending a signed copy to `cla@ntur-lab.com`).
+
+### Copyright Ownership & Third-Party Code
+Because NTUR LAB offers dual-licensing options for its projects, we enforce strict provenance rules on all contributions:
+
+1. **Original Work:** You may only submit code for which you (or your authorizing employer) hold the full copyright. If your contribution includes code authored by someone else, do not submit it without prior written approval from the maintainers in a GitHub issue.
+2. **Third-Party Dependencies:** Do not introduce new external crates or libraries without discussing them in an issue first. All third-party dependencies must use permissive licenses compatible with both our open-source licenses and commercial distribution (e.g., `MIT`, `Apache-2.0`, `BSD-2-Clause`, `BSD-3-Clause`, `ISC`). Copyleft dependencies (such as `GPL`, `AGPL`, or `LGPL`) are not allowed.
+3. **License Headers:** Every new source file must include the standard license header specified in the target repository's `LICENSE` file and existing source files. Copy the exact header from an existing file in that repository and set the current year.
 
 <a id="participate-in-reviews"></a>
 ### Participate in Reviews
 
 Helping to review pull requests is another great way to contribute.
 Your feedback can help to shape the implementation of new features.
-When reviewing pull requests, however, please refrain from approving or rejecting a PR unless you are a core committer for Spring Data.
+When reviewing pull requests, however, please refrain from approving or rejecting a PR unless you are a core committer for NTUR LAB.
 
 <a id="reference-documentation"></a>
 ### Reference Documentation
@@ -159,7 +170,7 @@ Feel free to use or propose anything.
   I.e., don't have separate commits for the fix and the test cases.
   When polishing pull requests requires some more effort, have a separate commit to clearly document the polishing (and attribute the efforts to you).
 * We usually use feature branches to work on GitHub issues and potentially let multiple people work on a feature.
-* Follow the commit message style described in <<quickstart>>.
+* Follow the commit message style described in [Quickstart](#quickstart).
   Especially the summary line should adhere to the style documented there.
 * After pushing fixes to the remote repository, mark the GitHub issues as resolved in and set the earliest milestone that ships the fix according to which branches you pushed to.
 * Avoid merge commits as they just tend to make it hard to understand what comes from where.
